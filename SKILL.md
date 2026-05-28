@@ -1,6 +1,11 @@
 ---
 name: reviewloop
 description: Bidirectional implement/review loop via GitHub PR comments. Use when you need automated code review with external agents on a pull request.
+user-invocable: true
+argument-hint: "<PR number> [--reviewer=<agent>] [--max-rounds=<N>]"
+metadata:
+  author: ragingwind
+  version: 1.0.0
 ---
 
 # Review Loop Skill
