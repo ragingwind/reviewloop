@@ -22,8 +22,10 @@ import threading
 
 import yaml
 
-PLUGIN_ROOT = os.environ.get(
-    "CLAUDE_PLUGIN_ROOT", os.path.dirname(os.path.abspath(__file__))
+PLUGIN_ROOT = (
+    os.environ.get("CLAUDE_SKILL_DIR")
+    or os.environ.get("CLAUDE_PLUGIN_ROOT")
+    or os.path.dirname(os.path.abspath(__file__))
 )
 CONFIG_PATH = os.path.join(PLUGIN_ROOT, "config.yaml")
 
